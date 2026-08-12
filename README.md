@@ -144,3 +144,16 @@ Based on the analysis, the following recommendations can be made:
 3. Offer suitable plans to customers with high monthly charges.
 4. Provide proactive customer support to customers showing signs of dissatisfaction.
 5. Use the machine learning model to identify high-risk customers and take preventive retention actions.
+
+## Setup and Installation
+
+### Step 1: Clone the Repository
+
+Open Command Prompt, Terminal, or Anaconda Prompt and run:
+
+```bash
+git clone https://github.com/Anujakhandve11/customer-churn-prediction.git
+
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+
+jupyter notebook
